@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Mukammal Lug'atlar</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(15, 12, 41, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 30px;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+        }
+
+        .navbar .logo {
+            color: #fff;
+            font-size: 1.5em;
+            font-weight: 700;
+        }
+
+        .navbar .logo span {
+            color: #667eea;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-links a {
+            color: #ccc;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 25px;
+            font-size: 0.8em;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            background: #667eea;
+            color: #fff;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 120px 20px 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .header h1 {
+            color: #fff;
+            font-size: 3em;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.2em;
+            margin-top: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            position: relative;
+            z-index: 1;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            padding: 15px 30px;
+            border-radius: 15px;
+            color: #fff;
+            text-align: center;
+        }
+
+        .stat-box .number {
+            font-size: 2em;
+            font-weight: 700;
+        }
+
+        .stat-box .label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        /* Topic Section */
+        .topic-section {
+            background: #fff;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            overflow: hidden;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+
+        .topic-section:hover {
+            transform: translateY(-3px);
+        }
+
+        .topic-header {
+            padding: 25px 30px;
+            color: #fff;
+            font-size: 1.6em;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .topic-header .emoji {
+            font-size: 1.5em;
+        }
+
+        .topic-header .toggle {
+            margin-left: auto;
+            font-size: 0.8em;
+            transition: transform 0.3s;
+        }
+
+        .topic-content {
+            padding: 0 25px 25px;
+        }
+
+        /* Sub categories */
+        .sub-category {
+            margin-top: 20px;
+        }
+
+        .sub-category h3 {
+            color: #2c3e50;
+            font-size: 1.15em;
+            margin-bottom: 12px;
+            padding: 8px 15px;
+            background: #f0f0f0;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        /* Word Table */
+        .word-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .word-table thead th {
+            background: #34495e;
+            color: #fff;
+            padding: 14px 16px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .word-table tbody td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #ecf0f1;
+            vertical-align: top;
+            font-size: 0.92em;
+            line-height: 1.5;
+        }
+
+        .word-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .word-table tbody tr:hover {
+            background: #f8f9ff;
+        }
+
+        .word-table tbody tr:nth-child(even) {
+            background: #fafafa;
+        }
+
+        .word-table tbody tr:nth-child(even):hover {
+            background: #f0f1ff;
+        }
+
+        .eng {
+            font-weight: 700;
+            color: #1a5276;
+            font-size: 1em;
+        }
+
+        .uzb {
+            color: #c0392b;
+            font-weight: 600;
+        }
+
+        .syn {
+            color: #8e44ad;
+            font-style: italic;
+        }
+
+        .ex {
+            color: #27ae60;
+            font-style: italic;
+            font-size: 0.9em;
+        }
+
+        .type-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75em;
+            font-weight: 600;
+            color: #fff;
+            margin-left: 5px;
+        }
+
+        .noun { background: #3498db; }
+        .verb { background: #e67e22; }
+        .adj { background: #2ecc71; }
+        .adv { background: #9b59b6; }
+        .phrase { background: #e74c3c; }
+
+        /* Phrase Sections */
+        .phrase-section {
+            background: #fff;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            overflow: hidden;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.15);
+        }
+
+        .phrase-header {
+            padding: 25px 30px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: #fff;
+            font-size: 1.6em;
+            font-weight: 700;
+        }
+
+        .phrase-content {
+            padding: 25px;
+        }
+
+        .phrase-group {
+            margin-bottom: 25px;
+            background: #f9f9f9;
+            border-radius: 12px;
+            padding: 20px;
+            border-left: 5px solid;
+        }
+
+        .phrase-group.opinion { border-left-color: #3498db; }
+        .phrase-group.agree { border-left-color: #2ecc71; }
+        .phrase-group.disagree { border-left-color: #e74c3c; }
+        .phrase-group.addition { border-left-color: #f39c12; }
+        .phrase-group.cause { border-left-color: #9b59b6; }
+        .phrase-group.example { border-left-color: #1abc9c; }
+        .phrase-group.time { border-left-color: #e67e22; }
+        .phrase-group.contrast { border-left-color: #34495e; }
+        .phrase-group.like { border-left-color: #e91e63; }
+        .phrase-group.dislike { border-left-color: #795548; }
+        .phrase-group.summary { border-left-color: #607d8b; }
+        .phrase-group.compare { border-left-color: #ff5722; }
+        .phrase-group.suggest { border-left-color: #4caf50; }
+        .phrase-group.explain { border-left-color: #00bcd4; }
+        .phrase-group.emphasize { border-left-color: #ff9800; }
+
+        .phrase-group h3 {
+            color: #2c3e50;
+            font-size: 1.15em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .phrase-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 10px 0;
+            border-bottom: 1px dashed #ddd;
+            gap: 20px;
+        }
+
+        .phrase-item:last-child {
+            border-bottom: none;
+        }
+
+        .phrase-eng {
+            font-weight: 600;
+            color: #1a5276;
+            flex: 1;
+            font-size: 0.95em;
+        }
+
+        .phrase-uzb {
+            color: #c0392b;
+            font-weight: 500;
+            flex: 1;
+            text-align: right;
+            font-size: 0.95em;
+        }
+
+        /* Color themes for topics */
+        .bg-education { background: linear-gradient(135deg, #667eea, #764ba2); }
+        .bg-work { background: linear-gradient(135deg, #f093fb, #f5576c); }
+        .bg-travel { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+        .bg-environment { background: linear-gradient(135deg, #43e97b, #38f9d7); color: #1a1a1a !important; }
+        .bg-technology { background: linear-gradient(135deg, #a18cd1, #fbc2eb); color: #1a1a1a !important; }
+        .bg-health { background: linear-gradient(135deg, #f6d365, #fda085); color: #1a1a1a !important; }
+        .bg-family { background: linear-gradient(135deg, #a1c4fd, #c2e9fb); color: #1a1a1a !important; }
+        .bg-food { background: linear-gradient(135deg, #ff9a9e, #fecfef); color: #1a1a1a !important; }
+        .bg-city { background: linear-gradient(135deg, #89f7fe, #66a6ff); }
+        .bg-media { background: linear-gradient(135deg, #c471f5, #fa71cd); }
+        .bg-sport { background: linear-gradient(135deg, #48c6ef, #6f86d6); }
+        .bg-crime { background: linear-gradient(135deg, #434343, #000000); }
+        .bg-culture { background: linear-gradient(135deg, #f83600, #f9d423); color: #1a1a1a !important; }
+        .bg-money { background: linear-gradient(135deg, #11998e, #38ef7d); color: #1a1a1a !important; }
+        .bg-emotion { background: linear-gradient(135deg, #fc5c7d, #6a82fb); }
+
+        /* Search */
+        .search-container {
+            max-width: 600px;
+            margin: -30px auto 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 18px 25px 18px 55px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            font-family: 'Poppins', sans-serif;
+            outline: none;
+            transition: box-shadow 0.3s;
+        }
+
+        .search-input:focus {
+            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.4);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.3em;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9em;
+        }
+
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        /* Scroll to top */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.5em;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.5);
+            transition: all 0.3s;
+            z-index: 999;
+            text-decoration: none;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(102, 126, 234, 0.7);
+        }
+
+        /* Legend */
+        .legend {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #fff;
+            font-size: 0.85em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.8em; }
+            .header p { font-size: 1em; }
+            .stats { gap: 10px; }
+            .stat-box { padding: 10px 20px; }
+            .stat-box .number { font-size: 1.5em; }
+            .navbar { flex-direction: column; gap: 10px; padding: 10px; }
+            .nav-links { gap: 3px; }
+            .nav-links a { padding: 5px 10px; font-size: 0.7em; }
+            .topic-header { font-size: 1.2em; padding: 18px 20px; }
+            .word-table thead th { padding: 10px 8px; font-size: 0.75em; }
+            .word-table tbody td { padding: 8px; font-size: 0.82em; }
+            .phrase-item { flex-direction: column; gap: 5px; }
+            .phrase-uzb { text-align: left; }
+            .container { padding: 15px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">📚 IELTS <span>Speaking</span></div>
+        <div class="nav-links">
+            <a href="#education">📖 Ta'lim</a>
+            <a href="#work">💼 Ish</a>
+            <a href="#travel">✈️ Sayohat</a>
+            <a href="#environment">🌍 Muhit</a>
+            <a href="#technology">💻 Texnologiya</a>
+            <a href="#health">🏥 Salomatlik</a>
+            <a href="#family">👨‍👩‍👧‍👦 Oila</a>
+            <a href="#food">🍕 Ovqat</a>
+            <a href="#city">🏙️ Shahar</a>
+            <a href="#media">📱 Media</a>
+            <a href="#sport">⚽ Sport</a>
+            <a href="#crime">⚖️ Jinoyat</a>
+            <a href="#culture">🎭 Madaniyat</a>
+            <a href="#money">💰 Pul</a>
+            <a href="#emotion">😊 His-tuyg'u</a>
+            <a href="#phrases">🗣️ Iboralar</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>📚 IELTS Speaking<br>Mukammal Lug'atlar To'plami</h1>
+        <p>Barcha mavzular, so'zlar, iboralar va gap boshlanishlari bilan</p>
+        <div class="stats">
+            <div class="stat-box">
+                <div class="number">500+</div>
+                <div class="label">So'zlar</div>
+            </div>
+            <div class="stat-box">
+                <div class="number">15</div>
+                <div class="label">Mavzular</div>
+            </div>
+            <div class="stat-box">
+                <div class="number">100+</div>
+                <div class="label">Iboralar</div>
+            </div>
+            <div class="stat-box">
+                <div class="number">500+</div>
+                <div class="label">Sinonimlar</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search -->
+    <div class="search-container">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" id="searchInput" placeholder="So'z qidirish..." onkeyup="searchWords()">
+    </div>
+
+    <div class="container">
+        <!-- Legend -->
+        <div class="legend">
+            <div class="legend-item"><span class="type-badge noun">n</span> Ot (Noun)</div>
+            <div class="legend-item"><span class="type-badge verb">v</span> Fe'l (Verb)</div>
+            <div class="legend-item"><span class="type-badge adj">adj</span> Sifat (Adjective)</div>
+            <div class="legend-item"><span class="type-badge adv">adv</span> Ravish (Adverb)</div>
+            <div class="legend-item"><span class="type-badge phrase">phr</span> Ibora (Phrase)</div>
+        </div>
+
+        <!-- ==================== 1. EDUCATION ==================== -->
+        <div class="topic-section" id="education">
+            <div class="topic-header bg-education">
+                <span class="emoji">📖</span>
+                1. Education – Ta'lim
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <h3>📚 Otlar (Nouns)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Knowledge</span><span class="type-badge noun">n</span></td><td><span class="uzb">bilim</span></td><td><span class="syn">wisdom, understanding, expertise</span></td><td><span class="ex">"Knowledge is power."</span></td></tr>
+                            <tr><td><span class="eng">Curriculum</span><span class="type-badge noun">n</span></td><td><span class="uzb">o'quv dasturi</span></td><td><span class="syn">syllabus, program, course</span></td><td><span class="ex">"The curriculum is very practical."</span></td></tr>
+                            <tr><td><span class="eng">Degree</span><span class="type-badge noun">n</span></td><td><span class="uzb">daraja, diplom</span></td><td><span class="syn">diploma, qualification, certificate</span></td><td><span class="ex">"I earned a degree in engineering."</span></td></tr>
+                            <tr><td><span class="eng">Lecture</span><span class="type-badge noun">n</span></td><td><span class="uzb">ma'ruza</span></td><td><span class="syn">seminar, presentation, talk</span></td><td><span class="ex">"The lecture was very informative."</span></td></tr>
+                            <tr><td><span class="eng">Scholarship</span><span class="type-badge noun">n</span></td><td><span class="uzb">stipendiya, grant</span></td><td><span class="syn">grant, funding, bursary</span></td><td><span class="ex">"She won a scholarship to study abroad."</span></td></tr>
+                            <tr><td><span class="eng">Assignment</span><span class="type-badge noun">n</span></td><td><span class="uzb">topshiriq</span></td><td><span class="syn">task, project, homework</span></td><td><span class="ex">"The assignment is due tomorrow."</span></td></tr>
+                            <tr><td><span class="eng">Examination</span><span class="type-badge noun">n</span></td><td><span class="uzb">imtihon</span></td><td><span class="syn">test, exam, assessment</span></td><td><span class="ex">"The examination was challenging."</span></td></tr>
+                            <tr><td><span class="eng">Tutor</span><span class="type-badge noun">n</span></td><td><span class="uzb">repetitor</span></td><td><span class="syn">instructor, mentor, coach</span></td><td><span class="ex">"My tutor helped me improve."</span></td></tr>
+                            <tr><td><span class="eng">Professor</span><span class="type-badge noun">n</span></td><td><span class="uzb">professor</span></td><td><span class="syn">teacher, lecturer, academic</span></td><td><span class="ex">"The professor is very knowledgeable."</span></td></tr>
+                            <tr><td><span class="eng">Research</span><span class="type-badge noun">n</span></td><td><span class="uzb">tadqiqot</span></td><td><span class="syn">study, investigation, analysis</span></td><td><span class="ex">"I conducted research on climate change."</span></td></tr>
+                            <tr><td><span class="eng">Classroom</span><span class="type-badge noun">n</span></td><td><span class="uzb">sinf xonasi</span></td><td><span class="syn">lecture room, study hall</span></td><td><span class="ex">"The classroom was well-equipped."</span></td></tr>
+                            <tr><td><span class="eng">Campus</span><span class="type-badge noun">n</span></td><td><span class="uzb">kampus</span></td><td><span class="syn">grounds, site, university area</span></td><td><span class="ex">"The campus is beautiful."</span></td></tr>
+                            <tr><td><span class="eng">Literacy</span><span class="type-badge noun">n</span></td><td><span class="uzb">savodxonlik</span></td><td><span class="syn">reading ability, education level</span></td><td><span class="ex">"Literacy rates have improved."</span></td></tr>
+                            <tr><td><span class="eng">Discipline</span><span class="type-badge noun">n</span></td><td><span class="uzb">intizom, fan</span></td><td><span class="syn">subject, field, order</span></td><td><span class="ex">"Discipline is important in school."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🔥 Fe'llar (Verbs)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Revise</span><span class="type-badge verb">v</span></td><td><span class="uzb">takrorlash</span></td><td><span class="syn">review, go over, study again</span></td><td><span class="ex">"I need to revise for my exams."</span></td></tr>
+                            <tr><td><span class="eng">Graduate</span><span class="type-badge verb">v</span></td><td><span class="uzb">bitirmoq</span></td><td><span class="syn">complete, finish, qualify</span></td><td><span class="ex">"I will graduate next year."</span></td></tr>
+                            <tr><td><span class="eng">Enroll</span><span class="type-badge verb">v</span></td><td><span class="uzb">ro'yxatga olmoq</span></td><td><span class="syn">register, sign up, join</span></td><td><span class="ex">"I enrolled in a new course."</span></td></tr>
+                            <tr><td><span class="eng">Memorize</span><span class="type-badge verb">v</span></td><td><span class="uzb">yodlash</span></td><td><span class="syn">learn by heart, remember</span></td><td><span class="ex">"I memorized 50 new words today."</span></td></tr>
+                            <tr><td><span class="eng">Educate</span><span class="type-badge verb">v</span></td><td><span class="uzb">o'qitmoq</span></td><td><span class="syn">teach, train, instruct</span></td><td><span class="ex">"Schools educate children."</span></td></tr>
+                            <tr><td><span class="eng">Cram</span><span class="type-badge verb">v</span></td><td><span class="uzb">zo'riqib o'qish</span></td><td><span class="syn">study hard, rush study</span></td><td><span class="ex">"I had to cram for the test."</span></td></tr>
+                            <tr><td><span class="eng">Assess</span><span class="type-badge verb">v</span></td><td><span class="uzb">baholash</span></td><td><span class="syn">evaluate, judge, grade</span></td><td><span class="ex">"Teachers assess students regularly."</span></td></tr>
+                            <tr><td><span class="eng">Specialize</span><span class="type-badge verb">v</span></td><td><span class="uzb">ixtisoslashmoq</span></td><td><span class="syn">focus on, concentrate on</span></td><td><span class="ex">"I specialize in biology."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🌈 Sifatlar (Adjectives)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Academic</span><span class="type-badge adj">adj</span></td><td><span class="uzb">akademik</span></td><td><span class="syn">scholarly, educational, intellectual</span></td><td><span class="ex">"Academic performance is important."</span></td></tr>
+                            <tr><td><span class="eng">Challenging</span><span class="type-badge adj">adj</span></td><td><span class="uzb">qiyin, sinovli</span></td><td><span class="syn">difficult, tough, demanding</span></td><td><span class="ex">"The course was very challenging."</span></td></tr>
+                            <tr><td><span class="eng">Qualified</span><span class="type-badge adj">adj</span></td><td><span class="uzb">malakali</span></td><td><span class="syn">skilled, competent, capable</span></td><td><span class="ex">"She is a highly qualified teacher."</span></td></tr>
+                            <tr><td><span class="eng">Compulsory</span><span class="type-badge adj">adj</span></td><td><span class="uzb">majburiy</span></td><td><span class="syn">mandatory, obligatory, required</span></td><td><span class="ex">"Education is compulsory until age 16."</span></td></tr>
+                            <tr><td><span class="eng">Illiterate</span><span class="type-badge adj">adj</span></td><td><span class="uzb">savodsiz</span></td><td><span class="syn">uneducated, unlettered</span></td><td><span class="ex">"Many adults are still illiterate."</span></td></tr>
+                            <tr><td><span class="eng">Outstanding</span><span class="type-badge adj">adj</span></td><td><span class="uzb">ajoyib</span></td><td><span class="syn">excellent, exceptional, brilliant</span></td><td><span class="ex">"She is an outstanding student."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 2. WORK ==================== -->
+        <div class="topic-section" id="work">
+            <div class="topic-header bg-work">
+                <span class="emoji">💼</span>
+                2. Work & Career – Ish va Karyera
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <h3>📚 Otlar (Nouns)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Salary</span><span class="type-badge noun">n</span></td><td><span class="uzb">maosh</span></td><td><span class="syn">wage, income, earnings, pay</span></td><td><span class="ex">"The salary is quite competitive."</span></td></tr>
+                            <tr><td><span class="eng">Promotion</span><span class="type-badge noun">n</span></td><td><span class="uzb">lavozim ko'tarilishi</span></td><td><span class="syn">advancement, rise, upgrade</span></td><td><span class="ex">"She got a promotion last month."</span></td></tr>
+                            <tr><td><span class="eng">Employer</span><span class="type-badge noun">n</span></td><td><span class="uzb">ish beruvchi</span></td><td><span class="syn">boss, manager, company</span></td><td><span class="ex">"My employer is very fair."</span></td></tr>
+                            <tr><td><span class="eng">Employee</span><span class="type-badge noun">n</span></td><td><span class="uzb">xodim</span></td><td><span class="syn">worker, staff member, personnel</span></td><td><span class="ex">"Every employee received a bonus."</span></td></tr>
+                            <tr><td><span class="eng">Colleague</span><span class="type-badge noun">n</span></td><td><span class="uzb">hamkasb</span></td><td><span class="syn">coworker, associate, partner</span></td><td><span class="ex">"My colleague is very helpful."</span></td></tr>
+                            <tr><td><span class="eng">Resume / CV</span><span class="type-badge noun">n</span></td><td><span class="uzb">rezyume</span></td><td><span class="syn">curriculum vitae, profile</span></td><td><span class="ex">"I updated my resume."</span></td></tr>
+                            <tr><td><span class="eng">Deadline</span><span class="type-badge noun">n</span></td><td><span class="uzb">muddat</span></td><td><span class="syn">time limit, due date, cutoff</span></td><td><span class="ex">"We have a tight deadline."</span></td></tr>
+                            <tr><td><span class="eng">Career</span><span class="type-badge noun">n</span></td><td><span class="uzb">karyera</span></td><td><span class="syn">profession, occupation, vocation</span></td><td><span class="ex">"I want to build a successful career."</span></td></tr>
+                            <tr><td><span class="eng">Experience</span><span class="type-badge noun">n</span></td><td><span class="uzb">tajriba</span></td><td><span class="syn">practice, background, expertise</span></td><td><span class="ex">"I have 5 years of experience."</span></td></tr>
+                            <tr><td><span class="eng">Overtime</span><span class="type-badge noun">n</span></td><td><span class="uzb">qo'shimcha ish vaqti</span></td><td><span class="syn">extra hours, additional work</span></td><td><span class="ex">"I work overtime every Friday."</span></td></tr>
+                            <tr><td><span class="eng">Unemployment</span><span class="type-badge noun">n</span></td><td><span class="uzb">ishsizlik</span></td><td><span class="syn">joblessness, redundancy</span></td><td><span class="ex">"Unemployment is a serious issue."</span></td></tr>
+                            <tr><td><span class="eng">Interview</span><span class="type-badge noun">n</span></td><td><span class="uzb">suhbat</span></td><td><span class="syn">meeting, assessment</span></td><td><span class="ex">"I had a job interview yesterday."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🔥 Fe'llar (Verbs)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Hire</span><span class="type-badge verb">v</span></td><td><span class="uzb">ishga olmoq</span></td><td><span class="syn">employ, recruit, engage</span></td><td><span class="ex">"They hired 10 new people."</span></td></tr>
+                            <tr><td><span class="eng">Fire / Dismiss</span><span class="type-badge verb">v</span></td><td><span class="uzb">ishdan bo'shatmoq</span></td><td><span class="syn">sack, let go, terminate</span></td><td><span class="ex">"He was fired for being late."</span></td></tr>
+                            <tr><td><span class="eng">Resign</span><span class="type-badge verb">v</span></td><td><span class="uzb">iste'foga chiqmoq</span></td><td><span class="syn">quit, leave, step down</span></td><td><span class="ex">"She resigned from her position."</span></td></tr>
+                            <tr><td><span class="eng">Retire</span><span class="type-badge verb">v</span></td><td><span class="uzb">nafaqaga chiqmoq</span></td><td><span class="syn">stop working, leave work</span></td><td><span class="ex">"My father retired last year."</span></td></tr>
+                            <tr><td><span class="eng">Commute</span><span class="type-badge verb">v</span></td><td><span class="uzb">ishga qatnash</span></td><td><span class="syn">travel, go back and forth</span></td><td><span class="ex">"I commute by bus every day."</span></td></tr>
+                            <tr><td><span class="eng">Manage</span><span class="type-badge verb">v</span></td><td><span class="uzb">boshqarmoq</span></td><td><span class="syn">lead, run, supervise, oversee</span></td><td><span class="ex">"She manages a team of 20."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🌈 Sifatlar (Adjectives)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Ambitious</span><span class="type-badge adj">adj</span></td><td><span class="uzb">shijoatli</span></td><td><span class="syn">driven, determined, motivated</span></td><td><span class="ex">"She is very ambitious."</span></td></tr>
+                            <tr><td><span class="eng">Competent</span><span class="type-badge adj">adj</span></td><td><span class="uzb">malakali</span></td><td><span class="syn">capable, skilled, proficient</span></td><td><span class="ex">"He is a competent worker."</span></td></tr>
+                            <tr><td><span class="eng">Stressful</span><span class="type-badge adj">adj</span></td><td><span class="uzb">stressli</span></td><td><span class="syn">demanding, pressured, tense</span></td><td><span class="ex">"My job is quite stressful."</span></td></tr>
+                            <tr><td><span class="eng">Part-time</span><span class="type-badge adj">adj</span></td><td><span class="uzb">yarim kunlik</span></td><td><span class="syn">half-day, partial</span></td><td><span class="ex">"I have a part-time job."</span></td></tr>
+                            <tr><td><span class="eng">Full-time</span><span class="type-badge adj">adj</span></td><td><span class="uzb">to'liq kunlik</span></td><td><span class="syn">permanent, regular</span></td><td><span class="ex">"I work full-time at a bank."</span></td></tr>
+                            <tr><td><span class="eng">Rewarding</span><span class="type-badge adj">adj</span></td><td><span class="uzb">qoniqarli</span></td><td><span class="syn">fulfilling, satisfying, worthwhile</span></td><td><span class="ex">"Teaching is a very rewarding job."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 3. TRAVEL ==================== -->
+        <div class="topic-section" id="travel">
+            <div class="topic-header bg-travel">
+                <span class="emoji">✈️</span>
+                3. Travel & Tourism – Sayohat va Turizm
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <h3>📚 Otlar va Fe'llar</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Destination</span><span class="type-badge noun">n</span></td><td><span class="uzb">manzil</span></td><td><span class="syn">location, place, target</span></td><td><span class="ex">"Paris is a popular destination."</span></td></tr>
+                            <tr><td><span class="eng">Journey</span><span class="type-badge noun">n</span></td><td><span class="uzb">sayohat</span></td><td><span class="syn">trip, voyage, travel, expedition</span></td><td><span class="ex">"It was a long journey by train."</span></td></tr>
+                            <tr><td><span class="eng">Accommodation</span><span class="type-badge noun">n</span></td><td><span class="uzb">turar joy</span></td><td><span class="syn">lodging, housing, hotel, hostel</span></td><td><span class="ex">"We found cheap accommodation."</span></td></tr>
+                            <tr><td><span class="eng">Sightseeing</span><span class="type-badge noun">n</span></td><td><span class="uzb">ko'rgazmalarni ko'rish</span></td><td><span class="syn">touring, exploring, visiting</span></td><td><span class="ex">"We went sightseeing in Rome."</span></td></tr>
+                            <tr><td><span class="eng">Souvenir</span><span class="type-badge noun">n</span></td><td><span class="uzb">esdalik sovg'a</span></td><td><span class="syn">memento, keepsake, gift</span></td><td><span class="ex">"I bought some souvenirs."</span></td></tr>
+                            <tr><td><span class="eng">Itinerary</span><span class="type-badge noun">n</span></td><td><span class="uzb">marshrut, reja</span></td><td><span class="syn">schedule, plan, route</span></td><td><span class="ex">"Here is our travel itinerary."</span></td></tr>
+                            <tr><td><span class="eng">Passport</span><span class="type-badge noun">n</span></td><td><span class="uzb">pasport</span></td><td><span class="syn">travel document, ID</span></td><td><span class="ex">"Don't forget your passport."</span></td></tr>
+                            <tr><td><span class="eng">Luggage</span><span class="type-badge noun">n</span></td><td><span class="uzb">yuk, bagaj</span></td><td><span class="syn">baggage, bags, suitcases</span></td><td><span class="ex">"My luggage was lost at the airport."</span></td></tr>
+                            <tr><td><span class="eng">Customs</span><span class="type-badge noun">n</span></td><td><span class="uzb">bojxona</span></td><td><span class="syn">border control, inspection</span></td><td><span class="ex">"We passed through customs quickly."</span></td></tr>
+                            <tr><td><span class="eng">Landmark</span><span class="type-badge noun">n</span></td><td><span class="uzb">mashhur joy</span></td><td><span class="syn">monument, attraction, site</span></td><td><span class="ex">"The Eiffel Tower is a famous landmark."</span></td></tr>
+                            <tr><td><span class="eng">Explore</span><span class="type-badge verb">v</span></td><td><span class="uzb">o'rganmoq, ko'rib chiqmoq</span></td><td><span class="syn">discover, investigate, travel</span></td><td><span class="ex">"I love to explore new places."</span></td></tr>
+                            <tr><td><span class="eng">Wander</span><span class="type-badge verb">v</span></td><td><span class="uzb">aylanmoq</span></td><td><span class="syn">roam, stroll, walk around</span></td><td><span class="ex">"We wandered through the old city."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🌈 Sifatlar (Adjectives)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Breathtaking</span><span class="type-badge adj">adj</span></td><td><span class="uzb">hayratlanarli</span></td><td><span class="syn">stunning, spectacular, amazing</span></td><td><span class="ex">"The view was breathtaking."</span></td></tr>
+                            <tr><td><span class="eng">Adventurous</span><span class="type-badge adj">adj</span></td><td><span class="uzb">sarguzashtli</span></td><td><span class="syn">daring, bold, exciting</span></td><td><span class="ex">"He is an adventurous traveler."</span></td></tr>
+                            <tr><td><span class="eng">Exotic</span><span class="type-badge adj">adj</span></td><td><span class="uzb">ekzotik, g'ayrioddiy</span></td><td><span class="syn">unusual, foreign, strange</span></td><td><span class="ex">"We tried exotic food."</span></td></tr>
+                            <tr><td><span class="eng">Scenic</span><span class="type-badge adj">adj</span></td><td><span class="uzb">manzarali</span></td><td><span class="syn">picturesque, beautiful, panoramic</span></td><td><span class="ex">"We took the scenic route."</span></td></tr>
+                            <tr><td><span class="eng">Touristy</span><span class="type-badge adj">adj</span></td><td><span class="uzb">sayyohlar ko'p</span></td><td><span class="syn">crowded, popular, commercial</span></td><td><span class="ex">"That area is too touristy."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 4. ENVIRONMENT ==================== -->
+        <div class="topic-section" id="environment">
+            <div class="topic-header bg-environment">
+                <span class="emoji">🌍</span>
+                4. Environment – Atrof-muhit
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <h3>📚 Otlar (Nouns)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Pollution</span><span class="type-badge noun">n</span></td><td><span class="uzb">ifloslanish</span></td><td><span class="syn">contamination, waste, smog</span></td><td><span class="ex">"Air pollution is increasing."</span></td></tr>
+                            <tr><td><span class="eng">Climate change</span><span class="type-badge noun">n</span></td><td><span class="uzb">iqlim o'zgarishi</span></td><td><span class="syn">global warming, weather shift</span></td><td><span class="ex">"Climate change affects everyone."</span></td></tr>
+                            <tr><td><span class="eng">Deforestation</span><span class="type-badge noun">n</span></td><td><span class="uzb">o'rmonlarni kesish</span></td><td><span class="syn">tree cutting, clearing, logging</span></td><td><span class="ex">"Deforestation destroys habitats."</span></td></tr>
+                            <tr><td><span class="eng">Ecosystem</span><span class="type-badge noun">n</span></td><td><span class="uzb">ekotizim</span></td><td><span class="syn">environment, habitat, biosphere</span></td><td><span class="ex">"The ecosystem is fragile."</span></td></tr>
+                            <tr><td><span class="eng">Biodiversity</span><span class="type-badge noun">n</span></td><td><span class="uzb">biologik xilma-xillik</span></td><td><span class="syn">variety, diversity, richness</span></td><td><span class="ex">"We must protect biodiversity."</span></td></tr>
+                            <tr><td><span class="eng">Emissions</span><span class="type-badge noun">n</span></td><td><span class="uzb">chiqindilar</span></td><td><span class="syn">pollutants, gases, discharge</span></td><td><span class="ex">"Carbon emissions are rising."</span></td></tr>
+                            <tr><td><span class="eng">Carbon footprint</span><span class="type-badge noun">n</span></td><td><span class="uzb">uglerod izi</span></td><td><span class="syn">emission impact, pollution level</span></td><td><span class="ex">"Reduce your carbon footprint."</span></td></tr>
+                            <tr><td><span class="eng">Conservation</span><span class="type-badge noun">n</span></td><td><span class="uzb">himoya qilish</span></td><td><span class="syn">protection, preservation, care</span></td><td><span class="ex">"Conservation efforts are growing."</span></td></tr>
+                            <tr><td><span class="eng">Drought</span><span class="type-badge noun">n</span></td><td><span class="uzb">qurg'oqchilik</span></td><td><span class="syn">dry spell, water shortage</span></td><td><span class="ex">"The drought lasted for months."</span></td></tr>
+                            <tr><td><span class="eng">Flood</span><span class="type-badge noun">n</span></td><td><span class="uzb">suv toshqini</span></td><td><span class="syn">deluge, overflow, inundation</span></td><td><span class="ex">"The flood destroyed many homes."</span></td></tr>
+                            <tr><td><span class="eng">Waste</span><span class="type-badge noun">n</span></td><td><span class="uzb">chiqindi</span></td><td><span class="syn">rubbish, garbage, trash, litter</span></td><td><span class="ex">"Reduce waste in your home."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🔥 Fe'llar (Verbs)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Recycle</span><span class="type-badge verb">v</span></td><td><span class="uzb">qayta ishlash</span></td><td><span class="syn">reuse, reprocess, repurpose</span></td><td><span class="ex">"We should recycle more."</span></td></tr>
+                            <tr><td><span class="eng">Pollute</span><span class="type-badge verb">v</span></td><td><span class="uzb">ifloslantirmoq</span></td><td><span class="syn">contaminate, dirty, poison</span></td><td><span class="ex">"Factories pollute the rivers."</span></td></tr>
+                            <tr><td><span class="eng">Preserve</span><span class="type-badge verb">v</span></td><td><span class="uzb">saqlamoq</span></td><td><span class="syn">protect, conserve, maintain</span></td><td><span class="ex">"We must preserve our forests."</span></td></tr>
+                            <tr><td><span class="eng">Deplete</span><span class="type-badge verb">v</span></td><td><span class="uzb">tugamoq, kamaymoq</span></td><td><span class="syn">exhaust, use up, drain</span></td><td><span class="ex">"Resources are being depleted."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🌈 Sifatlar (Adjectives)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Eco-friendly</span><span class="type-badge adj">adj</span></td><td><span class="uzb">ekologik toza</span></td><td><span class="syn">green, sustainable, clean</span></td><td><span class="ex">"Use eco-friendly products."</span></td></tr>
+                            <tr><td><span class="eng">Renewable</span><span class="type-badge adj">adj</span></td><td><span class="uzb">qayta tiklanadigan</span></td><td><span class="syn">sustainable, clean, green</span></td><td><span class="ex">"Solar is a renewable energy."</span></td></tr>
+                            <tr><td><span class="eng">Endangered</span><span class="type-badge adj">adj</span></td><td><span class="uzb">yo'qolib ketish xavfi ostidagi</span></td><td><span class="syn">at risk, threatened, vulnerable</span></td><td><span class="ex">"Pandas are endangered."</span></td></tr>
+                            <tr><td><span class="eng">Sustainable</span><span class="type-badge adj">adj</span></td><td><span class="uzb">barqaror</span></td><td><span class="syn">lasting, eco-friendly, viable</span></td><td><span class="ex">"We need sustainable development."</span></td></tr>
+                            <tr><td><span class="eng">Toxic</span><span class="type-badge adj">adj</span></td><td><span class="uzb">zaharli</span></td><td><span class="syn">poisonous, harmful, dangerous</span></td><td><span class="ex">"Toxic waste is dangerous."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 5. TECHNOLOGY ==================== -->
+        <div class="topic-section" id="technology">
+            <div class="topic-header bg-technology">
+                <span class="emoji">💻</span>
+                5. Technology – Texnologiya
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <h3>📚 Otlar va Fe'llar</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Device</span><span class="type-badge noun">n</span></td><td><span class="uzb">qurilma</span></td><td><span class="syn">gadget, appliance, tool</span></td><td><span class="ex">"I use many devices daily."</span></td></tr>
+                            <tr><td><span class="eng">Innovation</span><span class="type-badge noun">n</span></td><td><span class="uzb">yangilik</span></td><td><span class="syn">invention, creation, breakthrough</span></td><td><span class="ex">"Innovation drives progress."</span></td></tr>
+                            <tr><td><span class="eng">Artificial intelligence</span><span class="type-badge noun">n</span></td><td><span class="uzb">sun'iy intellekt</span></td><td><span class="syn">AI, machine learning, smart tech</span></td><td><span class="ex">"AI is transforming healthcare."</span></td></tr>
+                            <tr><td><span class="eng">Software</span><span class="type-badge noun">n</span></td><td><span class="uzb">dasturiy ta'minot</span></td><td><span class="syn">program, app, application</span></td><td><span class="ex">"I installed new software."</span></td></tr>
+                            <tr><td><span class="eng">Hardware</span><span class="type-badge noun">n</span></td><td><span class="uzb">apparat ta'minoti</span></td><td><span class="syn">equipment, machinery, devices</span></td><td><span class="ex">"The hardware needs upgrading."</span></td></tr>
+                            <tr><td><span class="eng">Database</span><span class="type-badge noun">n</span></td><td><span class="uzb">ma'lumotlar bazasi</span></td><td><span class="syn">repository, storage, archive</span></td><td><span class="ex">"The database stores customer info."</span></td></tr>
+                            <tr><td><span class="eng">Network</span><span class="type-badge noun">n</span></td><td><span class="uzb">tarmoq</span></td><td><span class="syn">system, web, grid, connection</span></td><td><span class="ex">"The network is unreliable."</span></td></tr>
+                            <tr><td><span class="eng">Cybersecurity</span><span class="type-badge noun">n</span></td><td><span class="uzb">kiberxavfsizlik</span></td><td><span class="syn">online security, data protection</span></td><td><span class="ex">"Cybersecurity is essential today."</span></td></tr>
+                            <tr><td><span class="eng">Automation</span><span class="type-badge noun">n</span></td><td><span class="uzb">avtomatlashtirish</span></td><td><span class="syn">mechanization, robotics</span></td><td><span class="ex">"Automation is replacing jobs."</span></td></tr>
+                            <tr><td><span class="eng">Upgrade</span><span class="type-badge verb">v</span></td><td><span class="uzb">yangilash</span></td><td><span class="syn">improve, update, enhance</span></td><td><span class="ex">"I upgraded my phone."</span></td></tr>
+                            <tr><td><span class="eng">Download</span><span class="type-badge verb">v</span></td><td><span class="uzb">yuklab olish</span></td><td><span class="syn">save, transfer, install</span></td><td><span class="ex">"I downloaded the latest version."</span></td></tr>
+                            <tr><td><span class="eng">Browse</span><span class="type-badge verb">v</span></td><td><span class="uzb">ko'rib chiqmoq</span></td><td><span class="syn">surf, search, explore</span></td><td><span class="ex">"I browse the internet daily."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🌈 Sifatlar (Adjectives)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Cutting-edge</span><span class="type-badge adj">adj</span></td><td><span class="uzb">eng zamonaviy</span></td><td><span class="syn">advanced, state-of-the-art, latest</span></td><td><span class="ex">"This is cutting-edge technology."</span></td></tr>
+                            <tr><td><span class="eng">User-friendly</span><span class="type-badge adj">adj</span></td><td><span class="uzb">foydalanishga qulay</span></td><td><span class="syn">easy to use, intuitive, simple</span></td><td><span class="ex">"The app is very user-friendly."</span></td></tr>
+                            <tr><td><span class="eng">Addictive</span><span class="type-badge adj">adj</span></td><td><span class="uzb">o'rganib qoladigan</span></td><td><span class="syn">habit-forming, compelling</span></td><td><span class="ex">"Social media can be addictive."</span></td></tr>
+                            <tr><td><span class="eng">Outdated</span><span class="type-badge adj">adj</span></td><td><span class="uzb">eskirgan</span></td><td><span class="syn">obsolete, old-fashioned, archaic</span></td><td><span class="ex">"My phone is outdated."</span></td></tr>
+                            <tr><td><span class="eng">Virtual</span><span class="type-badge adj">adj</span></td><td><span class="uzb">virtual</span></td><td><span class="syn">digital, online, simulated</span></td><td><span class="ex">"We had a virtual meeting."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 6. HEALTH ==================== -->
+        <div class="topic-section" id="health">
+            <div class="topic-header bg-health">
+                <span class="emoji">🏥</span>
+                6. Health & Lifestyle – Salomatlik va Turmush tarzi
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <h3>📚 Otlar (Nouns)</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Health</span><span class="type-badge noun">n</span></td><td><span class="uzb">salomatlik</span></td><td><span class="syn">wellness, fitness, well-being</span></td><td><span class="ex">"Health is the greatest wealth."</span></td></tr>
+                            <tr><td><span class="eng">Disease</span><span class="type-badge noun">n</span></td><td><span class="uzb">kasallik</span></td><td><span class="syn">illness, sickness, condition</span></td><td><span class="ex">"Heart disease is common."</span></td></tr>
+                            <tr><td><span class="eng">Diet</span><span class="type-badge noun">n</span></td><td><span class="uzb">ovqatlanish tartibi</span></td><td><span class="syn">nutrition, eating plan, regime</span></td><td><span class="ex">"I follow a balanced diet."</span></td></tr>
+                            <tr><td><span class="eng">Symptom</span><span class="type-badge noun">n</span></td><td><span class="uzb">belgi, alomat</span></td><td><span class="syn">sign, indication, warning</span></td><td><span class="ex">"Fever is a common symptom."</span></td></tr>
+                            <tr><td><span class="eng">Treatment</span><span class="type-badge noun">n</span></td><td><span class="uzb">davolash</span></td><td><span class="syn">therapy, cure, medication</span></td><td><span class="ex">"The treatment was effective."</span></td></tr>
+                            <tr><td><span class="eng">Mental health</span><span class="type-badge noun">n</span></td><td><span class="uzb">ruhiy salomatlik</span></td><td><span class="syn">psychological well-being</span></td><td><span class="ex">"Mental health matters."</span></td></tr>
+                            <tr><td><span class="eng">Stress</span><span class="type-badge noun">n</span></td><td><span class="uzb">stress</span></td><td><span class="syn">pressure, tension, anxiety</span></td><td><span class="ex">"Too much stress is harmful."</span></td></tr>
+                            <tr><td><span class="eng">Obesity</span><span class="type-badge noun">n</span></td><td><span class="uzb">semizlik</span></td><td><span class="syn">overweight, fatness</span></td><td><span class="ex">"Obesity is a growing problem."</span></td></tr>
+                            <tr><td><span class="eng">Recovery</span><span class="type-badge noun">n</span></td><td><span class="uzb">tuzalish</span></td><td><span class="syn">healing, improvement, rehab</span></td><td><span class="ex">"Recovery takes time."</span></td></tr>
+                            <tr><td><span class="eng">Vaccine</span><span class="type-badge noun">n</span></td><td><span class="uzb">vaksina</span></td><td><span class="syn">immunization, shot, jab</span></td><td><span class="ex">"The vaccine saved many lives."</span></td></tr>
+                            <tr><td><span class="eng">Addiction</span><span class="type-badge noun">n</span></td><td><span class="uzb">qaramlik</span></td><td><span class="syn">dependency, habit, compulsion</span></td><td><span class="ex">"Addiction is a serious problem."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="sub-category">
+                    <h3>🔥 Fe'llar va 🌈 Sifatlar</h3>
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Exercise</span><span class="type-badge verb">v</span></td><td><span class="uzb">mashq qilish</span></td><td><span class="syn">work out, train, keep fit</span></td><td><span class="ex">"I exercise every morning."</span></td></tr>
+                            <tr><td><span class="eng">Diagnose</span><span class="type-badge verb">v</span></td><td><span class="uzb">tashxis qo'ymoq</span></td><td><span class="syn">identify, determine, detect</span></td><td><span class="ex">"The doctor diagnosed the illness."</span></td></tr>
+                            <tr><td><span class="eng">Prevent</span><span class="type-badge verb">v</span></td><td><span class="uzb">oldini olmoq</span></td><td><span class="syn">avoid, stop, avert</span></td><td><span class="ex">"We can prevent many diseases."</span></td></tr>
+                            <tr><td><span class="eng">Nutritious</span><span class="type-badge adj">adj</span></td><td><span class="uzb">foydali (ovqat)</span></td><td><span class="syn">healthy, wholesome, nourishing</span></td><td><span class="ex">"Eat nutritious food."</span></td></tr>
+                            <tr><td><span class="eng">Sedentary</span><span class="type-badge adj">adj</span></td><td><span class="uzb">harakatsiz</span></td><td><span class="syn">inactive, desk-bound, still</span></td><td><span class="ex">"A sedentary lifestyle is unhealthy."</span></td></tr>
+                            <tr><td><span class="eng">Contagious</span><span class="type-badge adj">adj</span></td><td><span class="uzb">yuqumli</span></td><td><span class="syn">infectious, spreading, catching</span></td><td><span class="ex">"The flu is highly contagious."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 7. FAMILY ==================== -->
+        <div class="topic-section" id="family">
+            <div class="topic-header bg-family">
+                <span class="emoji">👨‍👩‍👧‍👦</span>
+                7. Family & Relationships – Oila va Munosabatlar
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Relative</span><span class="type-badge noun">n</span></td><td><span class="uzb">qarindosh</span></td><td><span class="syn">family member, kin, relation</span></td><td><span class="ex">"I have many relatives."</span></td></tr>
+                            <tr><td><span class="eng">Ancestor</span><span class="type-badge noun">n</span></td><td><span class="uzb">ajdod</span></td><td><span class="syn">forefather, predecessor</span></td><td><span class="ex">"My ancestors were farmers."</span></td></tr>
+                            <tr><td><span class="eng">Sibling</span><span class="type-badge noun">n</span></td><td><span class="uzb">aka-uka, opa-singil</span></td><td><span class="syn">brother, sister</span></td><td><span class="ex">"I have three siblings."</span></td></tr>
+                            <tr><td><span class="eng">Spouse</span><span class="type-badge noun">n</span></td><td><span class="uzb">turmush o'rtog'i</span></td><td><span class="syn">husband, wife, partner</span></td><td><span class="ex">"My spouse is supportive."</span></td></tr>
+                            <tr><td><span class="eng">Upbringing</span><span class="type-badge noun">n</span></td><td><span class="uzb">tarbiya</span></td><td><span class="syn">parenting, rearing, nurturing</span></td><td><span class="ex">"My upbringing was strict."</span></td></tr>
+                            <tr><td><span class="eng">Generation</span><span class="type-badge noun">n</span></td><td><span class="uzb">avlod</span></td><td><span class="syn">age group, cohort, era</span></td><td><span class="ex">"Each generation is different."</span></td></tr>
+                            <tr><td><span class="eng">Marriage</span><span class="type-badge noun">n</span></td><td><span class="uzb">nikoh</span></td><td><span class="syn">wedding, union, matrimony</span></td><td><span class="ex">"Marriage requires commitment."</span></td></tr>
+                            <tr><td><span class="eng">Divorce</span><span class="type-badge noun">n</span></td><td><span class="uzb">ajralish</span></td><td><span class="syn">separation, split, break-up</span></td><td><span class="ex">"Divorce rates are rising."</span></td></tr>
+                            <tr><td><span class="eng">Bond</span><span class="type-badge noun">n</span></td><td><span class="uzb">bog'liqlik</span></td><td><span class="syn">connection, tie, link</span></td><td><span class="ex">"We have a strong bond."</span></td></tr>
+                            <tr><td><span class="eng">Rely on</span><span class="type-badge verb">v</span></td><td><span class="uzb">ishonmoq, tayanmoq</span></td><td><span class="syn">depend on, count on, trust</span></td><td><span class="ex">"I rely on my family."</span></td></tr>
+                            <tr><td><span class="eng">Nurture</span><span class="type-badge verb">v</span></td><td><span class="uzb">parvarish qilmoq</span></td><td><span class="syn">raise, care for, foster</span></td><td><span class="ex">"Parents nurture their children."</span></td></tr>
+                            <tr><td><span class="eng">Supportive</span><span class="type-badge adj">adj</span></td><td><span class="uzb">qo'llab-quvvatlovchi</span></td><td><span class="syn">helpful, encouraging, caring</span></td><td><span class="ex">"My family is very supportive."</span></td></tr>
+                            <tr><td><span class="eng">Close-knit</span><span class="type-badge adj">adj</span></td><td><span class="uzb">juda yaqin</span></td><td><span class="syn">tight, united, bonded</span></td><td><span class="ex">"We are a close-knit family."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 8. FOOD ==================== -->
+        <div class="topic-section" id="food">
+            <div class="topic-header bg-food">
+                <span class="emoji">🍕</span>
+                8. Food & Cooking – Ovqat va Pishirish
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Cuisine</span><span class="type-badge noun">n</span></td><td><span class="uzb">oshxona, taom</span></td><td><span class="syn">cooking, food, gastronomy</span></td><td><span class="ex">"I love Italian cuisine."</span></td></tr>
+                            <tr><td><span class="eng">Recipe</span><span class="type-badge noun">n</span></td><td><span class="uzb">retsept</span></td><td><span class="syn">formula, instructions, method</span></td><td><span class="ex">"I found a great recipe online."</span></td></tr>
+                            <tr><td><span class="eng">Ingredient</span><span class="type-badge noun">n</span></td><td><span class="uzb">tarkibiy qism</span></td><td><span class="syn">component, element, item</span></td><td><span class="ex">"Fresh ingredients taste better."</span></td></tr>
+                            <tr><td><span class="eng">Appetite</span><span class="type-badge noun">n</span></td><td><span class="uzb">ishtaha</span></td><td><span class="syn">hunger, desire, craving</span></td><td><span class="ex">"I have a good appetite today."</span></td></tr>
+                            <tr><td><span class="eng">Portion</span><span class="type-badge noun">n</span></td><td><span class="uzb">ulush, porsiya</span></td><td><span class="syn">serving, amount, helping</span></td><td><span class="ex">"The portions were huge."</span></td></tr>
+                            <tr><td><span class="eng">Delicious</span><span class="type-badge adj">adj</span></td><td><span class="uzb">mazali</span></td><td><span class="syn">tasty, yummy, scrumptious, mouth-watering</span></td><td><span class="ex">"The food was absolutely delicious."</span></td></tr>
+                            <tr><td><span class="eng">Bland</span><span class="type-badge adj">adj</span></td><td><span class="uzb">mazasiz</span></td><td><span class="syn">tasteless, dull, flavorless</span></td><td><span class="ex">"The soup was bland."</span></td></tr>
+                            <tr><td><span class="eng">Spicy</span><span class="type-badge adj">adj</span></td><td><span class="uzb">achchiq</span></td><td><span class="syn">hot, peppery, fiery</span></td><td><span class="ex">"I enjoy spicy food."</span></td></tr>
+                            <tr><td><span class="eng">Homemade</span><span class="type-badge adj">adj</span></td><td><span class="uzb">uyda tayyorlangan</span></td><td><span class="syn">home-cooked, hand-made</span></td><td><span class="ex">"I prefer homemade food."</span></td></tr>
+                            <tr><td><span class="eng">Organic</span><span class="type-badge adj">adj</span></td><td><span class="uzb">organik</span></td><td><span class="syn">natural, chemical-free, pure</span></td><td><span class="ex">"I buy organic vegetables."</span></td></tr>
+                            <tr><td><span class="eng">Grill</span><span class="type-badge verb">v</span></td><td><span class="uzb">grilda pishirmoq</span></td><td><span class="syn">barbecue, roast, cook</span></td><td><span class="ex">"We grilled some meat."</span></td></tr>
+                            <tr><td><span class="eng">Fry</span><span class="type-badge verb">v</span></td><td><span class="uzb">qovurmoq</span></td><td><span class="syn">sauté, pan-fry, deep-fry</span></td><td><span class="ex">"I fried the eggs."</span></td></tr>
+                            <tr><td><span class="eng">Boil</span><span class="type-badge verb">v</span></td><td><span class="uzb">qaynatmoq</span></td><td><span class="syn">simmer, heat, cook</span></td><td><span class="ex">"Boil the water first."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 9. CITY ==================== -->
+        <div class="topic-section" id="city">
+            <div class="topic-header bg-city">
+                <span class="emoji">🏙️</span>
+                9. City & Countryside – Shahar va Qishloq
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Urban</span><span class="type-badge adj">adj</span></td><td><span class="uzb">shaharga oid</span></td><td><span class="syn">city, metropolitan, town</span></td><td><span class="ex">"Urban areas are crowded."</span></td></tr>
+                            <tr><td><span class="eng">Rural</span><span class="type-badge adj">adj</span></td><td><span class="uzb">qishloqqa oid</span></td><td><span class="syn">countryside, pastoral, agricultural</span></td><td><span class="ex">"Rural life is peaceful."</span></td></tr>
+                            <tr><td><span class="eng">Suburb</span><span class="type-badge noun">n</span></td><td><span class="uzb">shahar chetidagi hudud</span></td><td><span class="syn">outskirts, residential area</span></td><td><span class="ex">"I live in the suburbs."</span></td></tr>
+                            <tr><td><span class="eng">Traffic</span><span class="type-badge noun">n</span></td><td><span class="uzb">transport oqimi</span></td><td><span class="syn">congestion, vehicles, movement</span></td><td><span class="ex">"Traffic is terrible here."</span></td></tr>
+                            <tr><td><span class="eng">Commute</span><span class="type-badge noun">n</span></td><td><span class="uzb">ishga borish yo'li</span></td><td><span class="syn">journey, travel, trip</span></td><td><span class="ex">"My commute takes an hour."</span></td></tr>
+                            <tr><td><span class="eng">Skyscraper</span><span class="type-badge noun">n</span></td><td><span class="uzb">osmono'par bino</span></td><td><span class="syn">tower, high-rise, tall building</span></td><td><span class="ex">"There are many skyscrapers."</span></td></tr>
+                            <tr><td><span class="eng">Infrastructure</span><span class="type-badge noun">n</span></td><td><span class="uzb">infratuzilma</span></td><td><span class="syn">facilities, systems, structures</span></td><td><span class="ex">"The city's infrastructure is modern."</span></td></tr>
+                            <tr><td><span class="eng">Neighborhood</span><span class="type-badge noun">n</span></td><td><span class="uzb">mahalla</span></td><td><span class="syn">area, district, community</span></td><td><span class="ex">"My neighborhood is quiet."</span></td></tr>
+                            <tr><td><span class="eng">Crowded</span><span class="type-badge adj">adj</span></td><td><span class="uzb">gavjum</span></td><td><span class="syn">packed, busy, congested</span></td><td><span class="ex">"The market is always crowded."</span></td></tr>
+                            <tr><td><span class="eng">Peaceful</span><span class="type-badge adj">adj</span></td><td><span class="uzb">tinch</span></td><td><span class="syn">calm, quiet, serene, tranquil</span></td><td><span class="ex">"The village is very peaceful."</span></td></tr>
+                            <tr><td><span class="eng">Polluted</span><span class="type-badge adj">adj</span></td><td><span class="uzb">ifloslangan</span></td><td><span class="syn">dirty, contaminated, unclean</span></td><td><span class="ex">"The air is polluted."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 10. MEDIA ==================== -->
+        <div class="topic-section" id="media">
+            <div class="topic-header bg-media">
+                <span class="emoji">📱</span>
+                10. Media & Social Media – Media va Ijtimoiy tarmoq
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Advertisement</span><span class="type-badge noun">n</span></td><td><span class="uzb">reklama</span></td><td><span class="syn">ad, commercial, promotion</span></td><td><span class="ex">"Ads are everywhere these days."</span></td></tr>
+                            <tr><td><span class="eng">Broadcast</span><span class="type-badge noun">n</span></td><td><span class="uzb">efir, translyatsiya</span></td><td><span class="syn">transmission, show, program</span></td><td><span class="ex">"The broadcast reached millions."</span></td></tr>
+                            <tr><td><span class="eng">Journalism</span><span class="type-badge noun">n</span></td><td><span class="uzb">jurnalistika</span></td><td><span class="syn">reporting, media, press</span></td><td><span class="ex">"Journalism plays a vital role."</span></td></tr>
+                            <tr><td><span class="eng">Fake news</span><span class="type-badge noun">n</span></td><td><span class="uzb">soxta yangiliklar</span></td><td><span class="syn">misinformation, disinformation</span></td><td><span class="ex">"Fake news is a big problem."</span></td></tr>
+                            <tr><td><span class="eng">Influencer</span><span class="type-badge noun">n</span></td><td><span class="uzb">ta'sir etuvchi</span></td><td><span class="syn">content creator, blogger</span></td><td><span class="ex">"She is a famous influencer."</span></td></tr>
+                            <tr><td><span class="eng">Privacy</span><span class="type-badge noun">n</span></td><td><span class="uzb">shaxsiy hayot</span></td><td><span class="syn">confidentiality, secrecy</span></td><td><span class="ex">"Privacy is important online."</span></td></tr>
+                            <tr><td><span class="eng">Viral</span><span class="type-badge adj">adj</span></td><td><span class="uzb">viral, keng tarqalgan</span></td><td><span class="syn">trending, popular, widespread</span></td><td><span class="ex">"The video went viral."</span></td></tr>
+                            <tr><td><span class="eng">Reliable</span><span class="type-badge adj">adj</span></td><td><span class="uzb">ishonchli</span></td><td><span class="syn">trustworthy, dependable, credible</span></td><td><span class="ex">"Is this source reliable?"</span></td></tr>
+                            <tr><td><span class="eng">Biased</span><span class="type-badge adj">adj</span></td><td><span class="uzb">tarafkash</span></td><td><span class="syn">prejudiced, one-sided, partial</span></td><td><span class="ex">"The report was biased."</span></td></tr>
+                            <tr><td><span class="eng">Subscribe</span><span class="type-badge verb">v</span></td><td><span class="uzb">obuna bo'lmoq</span></td><td><span class="syn">follow, sign up, join</span></td><td><span class="ex">"I subscribed to the channel."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 11. SPORT ==================== -->
+        <div class="topic-section" id="sport">
+            <div class="topic-header bg-sport">
+                <span class="emoji">⚽</span>
+                11. Sports & Hobbies – Sport va Sevimli mashg'ulotlar
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Competition</span><span class="type-badge noun">n</span></td><td><span class="uzb">musobaqa</span></td><td><span class="syn">contest, tournament, match</span></td><td><span class="ex">"The competition was fierce."</span></td></tr>
+                            <tr><td><span class="eng">Champion</span><span class="type-badge noun">n</span></td><td><span class="uzb">chempion</span></td><td><span class="syn">winner, victor, title-holder</span></td><td><span class="ex">"He is the world champion."</span></td></tr>
+                            <tr><td><span class="eng">Spectator</span><span class="type-badge noun">n</span></td><td><span class="uzb">tomoshabin</span></td><td><span class="syn">viewer, audience, fan</span></td><td><span class="ex">"Thousands of spectators watched."</span></td></tr>
+                            <tr><td><span class="eng">Coach</span><span class="type-badge noun">n</span></td><td><span class="uzb">murabbiy</span></td><td><span class="syn">trainer, instructor, mentor</span></td><td><span class="ex">"My coach is very strict."</span></td></tr>
+                            <tr><td><span class="eng">Opponent</span><span class="type-badge noun">n</span></td><td><span class="uzb">raqib</span></td><td><span class="syn">rival, competitor, enemy</span></td><td><span class="ex">"The opponent was very strong."</span></td></tr>
+                            <tr><td><span class="eng">Defeat</span><span class="type-badge verb">v</span></td><td><span class="uzb">yengmoq</span></td><td><span class="syn">beat, overcome, conquer</span></td><td><span class="ex">"We defeated the other team."</span></td></tr>
+                            <tr><td><span class="eng">Score</span><span class="type-badge verb">v</span></td><td><span class="uzb">gol urmoq</span></td><td><span class="syn">get a goal, earn points</span></td><td><span class="ex">"He scored in the last minute."</span></td></tr>
+                            <tr><td><span class="eng">Athletic</span><span class="type-badge adj">adj</span></td><td><span class="uzb">sportchilik</span></td><td><span class="syn">fit, strong, muscular, sporty</span></td><td><span class="ex">"She has an athletic body."</span></td></tr>
+                            <tr><td><span class="eng">Competitive</span><span class="type-badge adj">adj</span></td><td><span class="uzb">raqobatli</span></td><td><span class="syn">ambitious, driven, fierce</span></td><td><span class="ex">"He is very competitive."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 12. CRIME ==================== -->
+        <div class="topic-section" id="crime">
+            <div class="topic-header bg-crime">
+                <span class="emoji">⚖️</span>
+                12. Crime & Law – Jinoyat va Qonun
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Crime</span><span class="type-badge noun">n</span></td><td><span class="uzb">jinoyat</span></td><td><span class="syn">offense, felony, violation</span></td><td><span class="ex">"Crime rates are decreasing."</span></td></tr>
+                            <tr><td><span class="eng">Criminal</span><span class="type-badge noun">n</span></td><td><span class="uzb">jinoyatchi</span></td><td><span class="syn">offender, lawbreaker, convict</span></td><td><span class="ex">"The criminal was caught."</span></td></tr>
+                            <tr><td><span class="eng">Punishment</span><span class="type-badge noun">n</span></td><td><span class="uzb">jazo</span></td><td><span class="syn">penalty, sentence, consequence</span></td><td><span class="ex">"The punishment was severe."</span></td></tr>
+                            <tr><td><span class="eng">Prison</span><span class="type-badge noun">n</span></td><td><span class="uzb">qamoqxona</span></td><td><span class="syn">jail, penitentiary, detention</span></td><td><span class="ex">"He was sent to prison."</span></td></tr>
+                            <tr><td><span class="eng">Theft</span><span class="type-badge noun">n</span></td><td><span class="uzb">o'g'rilik</span></td><td><span class="syn">robbery, stealing, burglary</span></td><td><span class="ex">"Theft is a common crime."</span></td></tr>
+                            <tr><td><span class="eng">Justice</span><span class="type-badge noun">n</span></td><td><span class="uzb">adolat</span></td><td><span class="syn">fairness, equity, law</span></td><td><span class="ex">"Justice must be served."</span></td></tr>
+                            <tr><td><span class="eng">Victim</span><span class="type-badge noun">n</span></td><td><span class="uzb">qurbon</span></td><td><span class="syn">sufferer, target, casualty</span></td><td><span class="ex">"The victim was helped by police."</span></td></tr>
+                            <tr><td><span class="eng">Evidence</span><span class="type-badge noun">n</span></td><td><span class="uzb">dalil</span></td><td><span class="syn">proof, clue, testimony</span></td><td><span class="ex">"There was strong evidence."</span></td></tr>
+                            <tr><td><span class="eng">Illegal</span><span class="type-badge adj">adj</span></td><td><span class="uzb">noqonuniy</span></td><td><span class="syn">unlawful, criminal, banned</span></td><td><span class="ex">"It is illegal to steal."</span></td></tr>
+                            <tr><td><span class="eng">Innocent</span><span class="type-badge adj">adj</span></td><td><span class="uzb">begunoh</span></td><td><span class="syn">not guilty, blameless, pure</span></td><td><span class="ex">"He was proven innocent."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 13. CULTURE ==================== -->
+        <div class="topic-section" id="culture">
+            <div class="topic-header bg-culture">
+                <span class="emoji">🎭</span>
+                13. Culture & Traditions – Madaniyat va An'analar
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Tradition</span><span class="type-badge noun">n</span></td><td><span class="uzb">an'ana</span></td><td><span class="syn">custom, practice, heritage</span></td><td><span class="ex">"We follow old traditions."</span></td></tr>
+                            <tr><td><span class="eng">Heritage</span><span class="type-badge noun">n</span></td><td><span class="uzb">meros</span></td><td><span class="syn">legacy, inheritance, culture</span></td><td><span class="ex">"Cultural heritage is important."</span></td></tr>
+                            <tr><td><span class="eng">Festival</span><span class="type-badge noun">n</span></td><td><span class="uzb">bayram, festival</span></td><td><span class="syn">celebration, event, ceremony</span></td><td><span class="ex">"The festival was amazing."</span></td></tr>
+                            <tr><td><span class="eng">Ceremony</span><span class="type-badge noun">n</span></td><td><span class="uzb">marosim</span></td><td><span class="syn">ritual, event, celebration</span></td><td><span class="ex">"The wedding ceremony was beautiful."</span></td></tr>
+                            <tr><td><span class="eng">Custom</span><span class="type-badge noun">n</span></td><td><span class="uzb">urf-odat</span></td><td><span class="syn">tradition, practice, habit</span></td><td><span class="ex">"This is a local custom."</span></td></tr>
+                            <tr><td><span class="eng">Identity</span><span class="type-badge noun">n</span></td><td><span class="uzb">o'zlik</span></td><td><span class="syn">individuality, character, self</span></td><td><span class="ex">"Culture shapes our identity."</span></td></tr>
+                            <tr><td><span class="eng">Multicultural</span><span class="type-badge adj">adj</span></td><td><span class="uzb">ko'p madaniyatli</span></td><td><span class="syn">diverse, mixed, varied</span></td><td><span class="ex">"London is a multicultural city."</span></td></tr>
+                            <tr><td><span class="eng">Traditional</span><span class="type-badge adj">adj</span></td><td><span class="uzb">an'anaviy</span></td><td><span class="syn">conventional, classic, old</span></td><td><span class="ex">"I wear traditional clothing."</span></td></tr>
+                            <tr><td><span class="eng">Celebrate</span><span class="type-badge verb">v</span></td><td><span class="uzb">nishonlamoq</span></td><td><span class="syn">commemorate, honor, observe</span></td><td><span class="ex">"We celebrate Navruz every year."</span></td></tr>
+                            <tr><td><span class="eng">Preserve</span><span class="type-badge verb">v</span></td><td><span class="uzb">saqlamoq</span></td><td><span class="syn">protect, maintain, conserve</span></td><td><span class="ex">"We must preserve our culture."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 14. MONEY ==================== -->
+        <div class="topic-section" id="money">
+            <div class="topic-header bg-money">
+                <span class="emoji">💰</span>
+                14. Money & Shopping – Pul va Xarid
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Budget</span><span class="type-badge noun">n</span></td><td><span class="uzb">byudjet</span></td><td><span class="syn">funds, finances, allowance</span></td><td><span class="ex">"I have a limited budget."</span></td></tr>
+                            <tr><td><span class="eng">Debt</span><span class="type-badge noun">n</span></td><td><span class="uzb">qarz</span></td><td><span class="syn">loan, obligation, liability</span></td><td><span class="ex">"I want to pay off my debt."</span></td></tr>
+                            <tr><td><span class="eng">Savings</span><span class="type-badge noun">n</span></td><td><span class="uzb">jamg'arma</span></td><td><span class="syn">reserves, nest egg, funds</span></td><td><span class="ex">"I put money into savings."</span></td></tr>
+                            <tr><td><span class="eng">Bargain</span><span class="type-badge noun">n</span></td><td><span class="uzb">arzon narx</span></td><td><span class="syn">deal, discount, good price</span></td><td><span class="ex">"I found a great bargain."</span></td></tr>
+                            <tr><td><span class="eng">Expense</span><span class="type-badge noun">n</span></td><td><span class="uzb">xarajat</span></td><td><span class="syn">cost, expenditure, spending</span></td><td><span class="ex">"Living expenses are high."</span></td></tr>
+                            <tr><td><span class="eng">Afford</span><span class="type-badge verb">v</span></td><td><span class="uzb">imkoni bo'lmoq</span></td><td><span class="syn">manage, have enough money</span></td><td><span class="ex">"I can't afford a new car."</span></td></tr>
+                            <tr><td><span class="eng">Invest</span><span class="type-badge verb">v</span></td><td><span class="uzb">sarmoya kiritmoq</span></td><td><span class="syn">put money in, fund, finance</span></td><td><span class="ex">"I want to invest wisely."</span></td></tr>
+                            <tr><td><span class="eng">Save</span><span class="type-badge verb">v</span></td><td><span class="uzb">tejash</span></td><td><span class="syn">put aside, keep, store</span></td><td><span class="ex">"I save money every month."</span></td></tr>
+                            <tr><td><span class="eng">Expensive</span><span class="type-badge adj">adj</span></td><td><span class="uzb">qimmat</span></td><td><span class="syn">costly, pricey, overpriced</span></td><td><span class="ex">"The restaurant was expensive."</span></td></tr>
+                            <tr><td><span class="eng">Affordable</span><span class="type-badge adj">adj</span></td><td><span class="uzb">arzon, hamyonbop</span></td><td><span class="syn">cheap, reasonable, budget-friendly</span></td><td><span class="ex">"The prices are affordable."</span></td></tr>
+                            <tr><td><span class="eng">Wealthy</span><span class="type-badge adj">adj</span></td><td><span class="uzb">boy</span></td><td><span class="syn">rich, prosperous, affluent, well-off</span></td><td><span class="ex">"He comes from a wealthy family."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 15. EMOTIONS ==================== -->
+        <div class="topic-section" id="emotion">
+            <div class="topic-header bg-emotion">
+                <span class="emoji">😊</span>
+                15. Emotions & Feelings – His-tuyg'ular
+            </div>
+            <div class="topic-content">
+                <div class="sub-category">
+                    <table class="word-table">
+                        <thead><tr><th>Inglizcha</th><th>O'zbekcha</th><th>Sinonimlari</th><th>Misol</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="eng">Happy</span><span class="type-badge adj">adj</span></td><td><span class="uzb">baxtli, xursand</span></td><td><span class="syn">joyful, pleased, delighted, cheerful, glad</span></td><td><span class="ex">"I feel happy today."</span></td></tr>
+                            <tr><td><span class="eng">Sad</span><span class="type-badge adj">adj</span></td><td><span class="uzb">g'amgin</span></td><td><span class="syn">unhappy, sorrowful, gloomy, miserable</span></td><td><span class="ex">"She felt sad about it."</span></td></tr>
+                            <tr><td><span class="eng">Angry</span><span class="type-badge adj">adj</span></td><td><span class="uzb">g'azablangan</span></td><td><span class="syn">furious, mad, irritated, annoyed</span></td><td><span class="ex">"He was very angry."</span></td></tr>
+                            <tr><td><span class="eng">Excited</span><span class="type-badge adj">adj</span></td><td><span class="uzb">hayajonlangan</span></td><td><span class="syn">thrilled, enthusiastic, eager</span></td><td><span class="ex">"I'm excited about the trip."</span></td></tr>
+                            <tr><td><span class="eng">Nervous</span><span class="type-badge adj">adj</span></td><td><span class="uzb">asabiy</span></td><td><span class="syn">anxious, worried, tense, uneasy</span></td><td><span class="ex">"I was nervous before the exam."</span></td></tr>
+                            <tr><td><span class="eng">Confident</span><span class="type-badge adj">adj</span></td><td><span class="uzb">ishonchli</span></td><td><span class="syn">self-assured, certain, bold</span></td><td><span class="ex">"She is very confident."</span></td></tr>
+                            <tr><td><span class="eng">Disappointed</span><span class="type-badge adj">adj</span></td><td><span class="uzb">hafsalasi pir bo'lgan</span></td><td><span class="syn">let down, upset, dissatisfied</span></td><td><span class="ex">"I was disappointed with the result."</span></td></tr>
+                            <tr><td><span class="eng">Grateful</span><span class="type-badge adj">adj</span></td><td><span class="uzb">minnatdor</span></td><td><span class="syn">thankful, appreciative</span></td><td><span class="ex">"I'm grateful for your help."</span></td></tr>
+                            <tr><td><span class="eng">Jealous</span><span class="type-badge adj">adj</span></td><td><span class="uzb">rashkchi, hasadchi</span></td><td><span class="syn">envious, resentful, covetous</span></td><td><span class="ex">"He was jealous of her success."</span></td></tr>
+                            <tr><td><span class="eng">Proud</span><span class="type-badge adj">adj</span></td><td><span class="uzb">faxrlanuvchi</span></td><td><span class="syn">satisfied, honored, pleased</span></td><td><span class="ex">"I'm proud of my children."</span></td></tr>
+                            <tr><td><span class="eng">Lonely</span><span class="type-badge adj">adj</span></td><td><span class="uzb">yolg'iz</span></td><td><span class="syn">isolated, alone, solitary</span></td><td><span class="ex">"He sometimes feels lonely."</span></td></tr>
+                            <tr><td><span class="eng">Overwhelmed</span><span class="type-badge adj">adj</span></td><td><span class="uzb">bosim ostida</span></td><td><span class="syn">stressed, burdened, swamped</span></td><td><span class="ex">"I felt overwhelmed by work."</span></td></tr>
+                            <tr><td><span class="eng">Frustrated</span><span class="type-badge adj">adj</span></td><td><span class="uzb">xafa, asabiy</span></td><td><span class="syn">annoyed, irritated, exasperated</span></td><td><span class="ex">"I felt frustrated with the delay."</span></td></tr>
+                            <tr><td><span class="eng">Amazed</span><span class="type-badge adj">adj</span></td><td><span class="uzb">hayratda</span></td><td><span class="syn">astonished, stunned, surprised</span></td><td><span class="ex">"I was amazed by the view."</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PHRASES SECTION ==================== -->
+        <div class="phrase-section" id="phrases">
+            <div class="phrase-header">🗣️ Gap Boshlash Iboralari va Foydali Ifodalar</div>
+            <div class="phrase-content">
+
+                <!-- 1. Fikr bildirish -->
+                <div class="phrase-group opinion">
+                    <h3>💭 Fikr bildirish (Giving Opinions)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">In my opinion,</span><span class="phrase-uzb">Mening fikrimcha,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">From my perspective,</span><span class="phrase-uzb">Mening nuqtai nazarimdan,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">As far as I'm concerned,</span><span class="phrase-uzb">Menga kelsa,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">It seems to me that...</span><span class="phrase-uzb">Menga shunday tuyuladiki...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I believe that...</span><span class="phrase-uzb">Men ishonaman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I strongly believe that...</span><span class="phrase-uzb">Men qat'iy ishonaman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">From my point of view,</span><span class="phrase-uzb">Mening nuqtai nazarimdan,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">The way I see it,</span><span class="phrase-uzb">Men ko'rib turganimdek,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I would say that...</span><span class="phrase-uzb">Men shuni aytgan bo'lardim...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I tend to think that...</span><span class="phrase-uzb">Men shunday deb o'ylayman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Personally, I think...</span><span class="phrase-uzb">Shaxsan men o'ylayman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">If you ask me,</span><span class="phrase-uzb">Agar mendan so'rasangiz,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm of the opinion that...</span><span class="phrase-uzb">Men shunday fikrdaman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm convinced that...</span><span class="phrase-uzb">Men ishonchim komilki...</span></div>
+                </div>
+
+                <!-- 2. Rozi bo'lish -->
+                <div class="phrase-group agree">
+                    <h3>✅ Rozi bo'lish (Agreeing)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">I completely agree.</span><span class="phrase-uzb">Men to'liq roziman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">That's a good point.</span><span class="phrase-uzb">Bu yaxshi fikr.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Exactly!</span><span class="phrase-uzb">Aynan!</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">You're absolutely right.</span><span class="phrase-uzb">Siz mutlaqo haqsiz.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I couldn't agree more.</span><span class="phrase-uzb">Bundan ko'proq rozi bo'la olmayman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">That's exactly what I think.</span><span class="phrase-uzb">Aynan men shunday o'ylayman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I share the same view.</span><span class="phrase-uzb">Men ham xuddi shunday fikrdaman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">That makes sense.</span><span class="phrase-uzb">Bu mantiqiy.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I feel the same way.</span><span class="phrase-uzb">Men ham xuddi shunday his qilaman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">No doubt about it.</span><span class="phrase-uzb">Bunga hech qanday shubha yo'q.</span></div>
+                </div>
+
+                <!-- 3. Rozi bo'lmaslik -->
+                <div class="phrase-group disagree">
+                    <h3>❌ Rozi bo'lmaslik (Disagreeing)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">I see your point, but...</span><span class="phrase-uzb">Fikringizni tushunaman, lekin...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm not sure I agree.</span><span class="phrase-uzb">Rozi ekanligimga ishonchim yo'q.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">That's one way to look at it, but...</span><span class="phrase-uzb">Buni bir tomondan ko'rish mumkin, lekin...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I respectfully disagree.</span><span class="phrase-uzb">Hurmat bilan rozi emasman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I understand, however...</span><span class="phrase-uzb">Tushunaman, ammo...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm afraid I can't agree with that.</span><span class="phrase-uzb">Afsuski bunga rozi bo'la olmayman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I beg to differ.</span><span class="phrase-uzb">Ruxsat bilan farqli fikrdaman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">That's not necessarily true.</span><span class="phrase-uzb">Bu albatta to'g'ri emas.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I don't think so.</span><span class="phrase-uzb">Men bunday deb o'ylamayman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I have a different opinion.</span><span class="phrase-uzb">Mening boshqacha fikrim bor.</span></div>
+                </div>
+
+                <!-- 4. Yoqtirish -->
+                <div class="phrase-group like">
+                    <h3>❤️ Yoqtirish / Yaxshi ko'rish (Likes & Preferences)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">I'm really into...</span><span class="phrase-uzb">Men juda qiziqaman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm fond of...</span><span class="phrase-uzb">Men yaxshi ko'raman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm a big fan of...</span><span class="phrase-uzb">Men katta muxlisiman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm passionate about...</span><span class="phrase-uzb">Men ishtiyoq bilan yaxshi ko'raman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I absolutely love...</span><span class="phrase-uzb">Men juda yaxshi ko'raman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I enjoy... very much.</span><span class="phrase-uzb">Men...dan juda zavqlanaman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm keen on...</span><span class="phrase-uzb">Men qiziqaman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I prefer... to...</span><span class="phrase-uzb">Men...ni ...dan afzal ko'raman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I have a soft spot for...</span><span class="phrase-uzb">Mening yuragim...ga moyil.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I adore...</span><span class="phrase-uzb">Men sig'inaman / juda yaxshi ko'raman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">... appeals to me.</span><span class="phrase-uzb">... menga yoqadi.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm attracted to...</span><span class="phrase-uzb">Meni... o'ziga tortadi.</span></div>
+                </div>
+
+                <!-- 5. Yoqtirmaslik -->
+                <div class="phrase-group dislike">
+                    <h3>👎 Yoqtirmaslik (Dislikes)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">I'm not really into...</span><span class="phrase-uzb">Men unchalik qiziqmayman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I can't stand...</span><span class="phrase-uzb">Men chidolmayman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm not a big fan of...</span><span class="phrase-uzb">Men katta muxlisi emasman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I dislike...</span><span class="phrase-uzb">Men yoqtirmayman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I absolutely hate...</span><span class="phrase-uzb">Men juda yomon ko'raman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">It doesn't appeal to me.</span><span class="phrase-uzb">Bu menga yoqmaydi.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I'm fed up with...</span><span class="phrase-uzb">Mendan...chiqib ketdi / to'ydim.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I find it boring/annoying.</span><span class="phrase-uzb">Buni zerikarli/bezovta qiluvchi deb topaman.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I have no interest in...</span><span class="phrase-uzb">Meni... umuman qiziqtirmaydi.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">... puts me off.</span><span class="phrase-uzb">... meni bezdiradadi.</span></div>
+                </div>
+
+                <!-- 6. Qo'shimcha ma'lumot -->
+                <div class="phrase-group addition">
+                    <h3>➕ Qo'shimcha ma'lumot berish (Adding Information)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">Moreover,</span><span class="phrase-uzb">Bundan tashqari,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Furthermore,</span><span class="phrase-uzb">Yana shuningdek,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">In addition,</span><span class="phrase-uzb">Qo'shimcha ravishda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Additionally,</span><span class="phrase-uzb">Bundan tashqari,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Not only that, but also...</span><span class="phrase-uzb">Faqat bu emas, balki...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">On top of that,</span><span class="phrase-uzb">Buning ustiga,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">What's more,</span><span class="phrase-uzb">Yana nima,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Besides,</span><span class="phrase-uzb">Bundan tashqari,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Apart from that,</span><span class="phrase-uzb">Bundan boshqa,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">As well as that,</span><span class="phrase-uzb">Shuningdek,</span></div>
+                </div>
+
+                <!-- 7. Sabab-natija -->
+                <div class="phrase-group cause">
+                    <h3>🔗 Sabab va Natija (Cause & Effect)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">The main reason is...</span><span class="phrase-uzb">Asosiy sabab...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">As a result,</span><span class="phrase-uzb">Natijada,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Therefore,</span><span class="phrase-uzb">Shuning uchun,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Consequently,</span><span class="phrase-uzb">Natijada,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">This leads to...</span><span class="phrase-uzb">Bu ...ga olib keladi.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Because of this,</span><span class="phrase-uzb">Shu sababli,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Due to the fact that...</span><span class="phrase-uzb">...tufayli,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">That's why...</span><span class="phrase-uzb">Shuning uchun...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">This is because...</span><span class="phrase-uzb">Buning sababi...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">For this reason,</span><span class="phrase-uzb">Shu sababga ko'ra,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Hence,</span><span class="phrase-uzb">Shu bois,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Thus,</span><span class="phrase-uzb">Shunday qilib,</span></div>
+                </div>
+
+                <!-- 8. Misol keltirish -->
+                <div class="phrase-group example">
+                    <h3>📌 Misol keltirish (Giving Examples)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">For example,</span><span class="phrase-uzb">Masalan,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">For instance,</span><span class="phrase-uzb">Misol uchun,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Such as...</span><span class="phrase-uzb">Masalan...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">To illustrate,</span><span class="phrase-uzb">Tasvirlash uchun,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">A good example of this is...</span><span class="phrase-uzb">Bunga yaxshi misol...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">To give you an idea,</span><span class="phrase-uzb">Sizga tasavvur berish uchun,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Let me give you an example.</span><span class="phrase-uzb">Sizga misol keltirayin.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Take...for example.</span><span class="phrase-uzb">Masalan...ni olaylik.</span></div>
+                </div>
+
+                <!-- 9. Vaqt haqida -->
+                <div class="phrase-group time">
+                    <h3>⏰ Vaqt va Tartib (Time & Sequence)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">First of all,</span><span class="phrase-uzb">Avvalo,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Secondly,</span><span class="phrase-uzb">Ikkinchidan,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Thirdly,</span><span class="phrase-uzb">Uchinchidan,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Finally,</span><span class="phrase-uzb">Nihoyat,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">In the past,</span><span class="phrase-uzb">O'tmishda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Nowadays,</span><span class="phrase-uzb">Hozirgi kunda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">In the future,</span><span class="phrase-uzb">Kelajakda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Currently,</span><span class="phrase-uzb">Hozirda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Recently,</span><span class="phrase-uzb">Yaqinda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Eventually,</span><span class="phrase-uzb">Oxir-oqibat,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Meanwhile,</span><span class="phrase-uzb">Shu orada,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">At the same time,</span><span class="phrase-uzb">Bir vaqtda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Gradually,</span><span class="phrase-uzb">Asta-sekin,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Immediately,</span><span class="phrase-uzb">Darhol,</span></div>
+                </div>
+
+                <!-- 10. Qarama-qarshilik -->
+                <div class="phrase-group contrast">
+                    <h3>⚖️ Qarama-qarshilik (Contrasting)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">However,</span><span class="phrase-uzb">Biroq,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">On the other hand,</span><span class="phrase-uzb">Ikkinchi tomondan,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Nevertheless,</span><span class="phrase-uzb">Shunga qaramay,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Although...</span><span class="phrase-uzb">Garchi...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Despite the fact that...</span><span class="phrase-uzb">...ga qaramay,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">In contrast,</span><span class="phrase-uzb">Aksincha,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">While...</span><span class="phrase-uzb">...bo'lsa ham,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Even though...</span><span class="phrase-uzb">Garchi...bo'lsa ham,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">On the contrary,</span><span class="phrase-uzb">Aksincha,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Whereas...</span><span class="phrase-uzb">Holbuki...,</span></div>
+                </div>
+
+                <!-- 11. Solishtirish -->
+                <div class="phrase-group compare">
+                    <h3>🔄 Solishtirish (Comparing)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">Similarly,</span><span class="phrase-uzb">Xuddi shunday,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">In comparison,</span><span class="phrase-uzb">Solishtirganda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Compared to...</span><span class="phrase-uzb">...bilan solishtirganda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Likewise,</span><span class="phrase-uzb">Xuddi shunday,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">...is much better/worse than...</span><span class="phrase-uzb">...dan ancha yaxshi/yomon...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">There's a big difference between...</span><span class="phrase-uzb">...o'rtasida katta farq bor.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">They have a lot in common.</span><span class="phrase-uzb">Ularning ko'p o'xshash joylari bor.</span></div>
+                </div>
+
+                <!-- 12. Taklif qilish -->
+                <div class="phrase-group suggest">
+                    <h3>💡 Taklif qilish (Suggesting)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">I would suggest that...</span><span class="phrase-uzb">Men taklif qilaman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">It might be a good idea to...</span><span class="phrase-uzb">...yaxshi fikr bo'lishi mumkin.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Perhaps we should...</span><span class="phrase-uzb">Ehtimol biz...lashimiz kerak.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">One solution could be...</span><span class="phrase-uzb">Bir yechim...bo'lishi mumkin.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">What if we...</span><span class="phrase-uzb">Agar biz...chi?</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">How about...</span><span class="phrase-uzb">...qanday bo'ladi?</span></div>
+                </div>
+
+                <!-- 13. Tushuntirish -->
+                <div class="phrase-group explain">
+                    <h3>📝 Tushuntirish (Explaining)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">What I mean is...</span><span class="phrase-uzb">Men nazarda tutganim...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">In other words,</span><span class="phrase-uzb">Boshqa so'z bilan aytganda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">To put it simply,</span><span class="phrase-uzb">Oddiy qilib aytganda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">That is to say,</span><span class="phrase-uzb">Ya'ni,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Let me explain.</span><span class="phrase-uzb">Tushuntirayin.</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">What I'm trying to say is...</span><span class="phrase-uzb">Men aytmoqchi bo'lgan narsa...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">To clarify,</span><span class="phrase-uzb">Aniqlashtirish uchun,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Basically,</span><span class="phrase-uzb">Asosan,</span></div>
+                </div>
+
+                <!-- 14. Ta'kidlash -->
+                <div class="phrase-group emphasize">
+                    <h3>⚡ Ta'kidlash (Emphasizing)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">It is worth mentioning that...</span><span class="phrase-uzb">Shuni ta'kidlash kerakki...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">I would like to point out that...</span><span class="phrase-uzb">Shuni ta'kidlamoqchiman...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">To be honest,</span><span class="phrase-uzb">Rostini aytsam,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Frankly speaking,</span><span class="phrase-uzb">Ochiq aytsam,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Without a doubt,</span><span class="phrase-uzb">Shubhasiz,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">It goes without saying that...</span><span class="phrase-uzb">Aytilmasa ham tushunarli...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Undoubtedly,</span><span class="phrase-uzb">Shubhasiz,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">As a matter of fact,</span><span class="phrase-uzb">Aslida,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">The most important thing is...</span><span class="phrase-uzb">Eng muhim narsa...</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Above all,</span><span class="phrase-uzb">Eng avvalo,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Needless to say,</span><span class="phrase-uzb">Aytilishi shart emas, lekin...</span></div>
+                </div>
+
+                <!-- 15. Xulosa -->
+                <div class="phrase-group summary">
+                    <h3>📋 Xulosa qilish (Summarizing)</h3>
+                    <div class="phrase-item"><span class="phrase-eng">In conclusion,</span><span class="phrase-uzb">Xulosa qilib aytganda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">To sum up,</span><span class="phrase-uzb">Umumlashtirganada,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">All in all,</span><span class="phrase-uzb">Umuman olganda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Overall,</span><span class="phrase-uzb">Umuman,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">In short,</span><span class="phrase-uzb">Qisqasi,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">On the whole,</span><span class="phrase-uzb">Umuman olganda,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">Taking everything into account,</span><span class="phrase-uzb">Hamma narsani hisobga olsak,</span></div>
+                    <div class="phrase-item"><span class="phrase-eng">To wrap up,</span><span class="phrase-uzb">Yakunlash uchun,</span></div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Scroll to Top -->
+    <a href="#" class="scroll-top" title="Tepaga qaytish">⬆</a>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>📚 IELTS Speaking Mukammal Lug'atlar To'plami | 2025</p>
+        <p>✅ 15 Mavzu | 500+ So'z | 100+ Ibora | Barcha Sinonimlar va Tarjimalar bilan</p>
+    </div>
+
+    <script>
+        // Search function
+        function searchWords() {
+            let input = document.getElementById('searchInput').value.toLowerCase();
+            let tables = document.querySelectorAll('.word-table tbody tr');
+            let phraseItems = document.querySelectorAll('.phrase-item');
+
+            tables.forEach(function(row) {
+                let text = row.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+
+            phraseItems.forEach(function(item) {
+                let text = item.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    item.style.display = '';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                let target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
